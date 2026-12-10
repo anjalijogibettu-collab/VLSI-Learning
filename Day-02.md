@@ -52,5 +52,3 @@ Practical Learning
 
 VLSI Chapter – Learn. Design. Innovate.
 
-
-
