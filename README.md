@@ -42,5 +42,4 @@ My VLSI projects will be added here.
 
 \## Learning Journey
 
-This repository documents my VLSI learning journey.Learning Status: Semiconductor Design
-
+Learning Status: Semiconductor and Digital Design
